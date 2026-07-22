@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>바텍 HW 개발 면접 가이드</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231d1d1f'/%3E%3Cpath d='M17 17h9l6 25 6-25h9L37 49H27z' fill='white'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="assets/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="면접 가이드 홈">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span>
+          <strong>Vatech Interview</strong>
+          <small>HW Development</small>
+        </span>
+      </a>
+
+      <label class="search" for="global-search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m2.35-5.15A7.5 7.5 0 1 1 4 11.5a7.5 7.5 0 0 1 15 0Z"/></svg>
+        <span class="sr-only">질문 검색</span>
+        <input id="global-search" type="search" placeholder="질문·키워드 검색" autocomplete="off">
+        <kbd>Ctrl K</kbd>
+      </label>
+    </header>
+
+    <div class="page-shell" id="top">
+      <aside class="sidebar" aria-label="문서 탐색">
+        <nav id="section-nav" class="section-nav"></nav>
+        <div class="progress-card">
+          <div class="progress-label">
+            <span>확인한 답변</span>
+            <strong id="progress-count">0 / 0</strong>
+          </div>
+          <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+          <button class="reset-button" id="reset-progress" type="button">진행상황 초기화</button>
+        </div>
+      </aside>
+
+      <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">INTERVIEW DAY · 2026.07.22</p>
+            <h1 id="hero-title">말할 답변만.<br><span>한눈에, 확실하게.</span></h1>
+            <p id="hero-subtitle" class="hero-subtitle"></p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#core">핵심 답변 보기</a>
+              <button class="secondary-button" id="expand-priority" type="button">A 답변 모두 열기</button>
+            </div>
+          </div>
+          <div class="strategy-card">
+            <span>오늘의 한 줄 전략</span>
+            <strong id="strategy-text"></strong>
+            <div class="strategy-metrics" id="strategy-metrics"></div>
+          </div>
+        </section>
+
+        <div class="mobile-nav-wrap">
+          <nav id="mobile-nav" class="mobile-nav" aria-label="모바일 문서 탐색"></nav>
+        </div>
+
+        <div id="search-status" class="search-status" aria-live="polite"></div>
+        <div id="content-root"></div>
+
+        <section id="empty-state" class="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <h2>검색 결과가 없습니다.</h2>
+          <p>질문, 기술명 또는 프로젝트 이름으로 다시 검색해보세요.</p>
+        </section>
+
+        <footer>
+          <p>면접 답변은 통째로 암기하지 말고 결론과 근거의 순서만 기억하세요.</p>
+          <button type="button" onclick="window.print()">인쇄용으로 보기</button>
+        </footer>
+      </main>
+    </div>
+
+    <script src="assets/content.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
